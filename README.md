@@ -1,3 +1,18 @@
+# ⚠️ IMPORTANT
+This project is archived and unmaintained, as Brave [finally gave us an official way to turn off AI completely](https://brave.com/blog/search-subdomains/), with the same result as this script. Though, I will be keeping this repository up, as it may still be useful in  certain circumstances (i.e. for a browser that can use userscripts but not support custom search engines)
+
+[Official instructions](https://noai.search.brave.com/default)
+
+If your browser provides a way to add custom search engines, use these strings:
+###### Search string URL
+```
+https://noai.search.brave.com/search?q=%s
+```
+###### Search suggestion APl
+```
+https://search.brave.com/api/suggest?q=%s
+```
+
 # Brave Search AI Remover
 A userscript to remove AI features from Brave Search. Works on desktop browsers and supported browsers on mobile operating systems.
 
